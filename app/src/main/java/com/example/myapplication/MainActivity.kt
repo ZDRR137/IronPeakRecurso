@@ -131,7 +131,7 @@ fun HomeScreen(selected: Screen, open: (Screen) -> Unit) {
                 .padding(16.dp)
         ) {
             UserCard(open)
-            Spacer(Modifier.height(18.dp))
+            Spacer(Modifier.height(18.dp) )
             LazyVerticalGrid(
                 columns = GridCells.Fixed(2),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
